@@ -21,7 +21,8 @@
     "name": "GV2",
     "url": "https://rdsiwwnfdtikroqvwpzt.supabase.co",
     "key": "sb_publishable_Tyd6TmUXUTFm9AY_08bxrw_zvrr6lic",
-    "rpc": "keepalive_ping"
+    "rpc": "keepalive_ping",
+    "enabled": false
   },
   {
     "name": "newsproof",
@@ -51,7 +52,8 @@
     "name": "PD Deals",
     "url": "https://upmornmznyfvenlhxuau.supabase.co",
     "key": "sb_publishable_toVZHGh35mT7p2LXokWlIg_8sqoVPQ5",
-    "rpc": "keepalive_ping"
+    "rpc": "keepalive_ping",
+    "enabled": false
   },
   {
     "name": "Auction Graph (SYD)",
